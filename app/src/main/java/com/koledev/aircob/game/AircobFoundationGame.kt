@@ -5,6 +5,7 @@ import com.badlogic.gdx.Gdx
 import com.badlogic.gdx.Input
 import com.badlogic.gdx.InputAdapter
 import com.badlogic.gdx.assets.AssetManager
+import com.badlogic.gdx.assets.loaders.TextureLoader.TextureParameter
 import com.badlogic.gdx.graphics.Color
 import com.badlogic.gdx.graphics.GL20
 import com.badlogic.gdx.graphics.OrthographicCamera
@@ -173,7 +174,7 @@ class AircobFoundationGame(
             if (path.startsWith("aircob/audio/")) {
                 assets.load(path, Sound::class.java)
             } else {
-                val p = Texture.TextureParameter().apply {
+                val p = TextureParameter().apply {
                     minFilter = Texture.TextureFilter.Linear
                     magFilter = Texture.TextureFilter.Linear
                 }
